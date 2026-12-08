@@ -19,79 +19,78 @@
 
 ## 💫 About Me
 
-I'm a **Software Engineering student** at the **Royal University of Phnom Penh** 🇰🇭, passionate about building useful software and learning new technologies.
-
-- 🔭 Building web and mobile apps with **React**, **Vue / Nuxt**, and **Ionic**
-- 🌱 Currently exploring **Flutter** and **React Native**
-- 🎨 I care about clean, modern UI and good user experience
-- 📫 Reach me by email: **langmakara007@gmail.com**
+```js
+const makara = {
+  name: "Lang Makara",
+  role: "Software Engineering Student",
+  university: "Royal University of Phnom Penh 🇰🇭",
+  focus: ["Web", "Mobile", "UI/UX"],
+  currentlyBuilding: "Web & mobile apps with React, Vue/Nuxt and Ionic",
+  currentlyLearning: ["Flutter", "React Native"],
+  funFact: "I love clean, modern interfaces",
+  contact: "langmakara007@gmail.com",
+};
+```
 
 ---
 
-## 💻 Tech Stack
+## 🧰 Tech Stack
 
-**Languages**
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,cpp,cs,java,js,html,css&theme=dark" /><br/>
+  <img src="https://skillicons.dev/icons?i=react,vue,nuxtjs,ionic,flutter,nodejs&theme=dark" /><br/>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,docker,git,figma&theme=dark" />
+</p>
 
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+<details>
+<summary><b>See full list</b></summary>
 
-**Frontend**
+| Category | Technologies |
+|---|---|
+| **Languages** | C, C++, C#, Java, JavaScript |
+| **Frontend** | HTML5, CSS3, React, Chakra UI, Vue 3, Nuxt 3 |
+| **Mobile** | Ionic, Capacitor, Flutter |
+| **Backend** | Node.js |
+| **Database** | MySQL, PostgreSQL |
+| **Tools** | Git, Docker, Figma, Cisco |
 
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Chakra UI](https://img.shields.io/badge/chakra--ui-319795?style=for-the-badge&logo=chakraui&logoColor=white)
-![Vue.js](https://img.shields.io/badge/vue.js-%234FC08D.svg?style=for-the-badge&logo=vuedotjs&logoColor=white)
-![Nuxt](https://img.shields.io/badge/nuxt-%2300C58E.svg?style=for-the-badge&logo=nuxtdotjs&logoColor=white)
-
-**Mobile**
-
-![Ionic](https://img.shields.io/badge/ionic-%233880FF.svg?style=for-the-badge&logo=ionic&logoColor=white)
-![Capacitor](https://img.shields.io/badge/capacitor-%23119EFF.svg?style=for-the-badge&logo=capacitor&logoColor=white)
-![Flutter](https://img.shields.io/badge/flutter-%2302569B.svg?style=for-the-badge&logo=flutter&logoColor=white)
-
-**Backend & Database**
-
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-
-**Tools & Others**
-
-![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black)
+</details>
 
 ---
 
 ## 📊 GitHub Stats
 
-<div align="center">
+<p align="center">
+  <img src="./github-metrics.svg" alt="GitHub metrics" width="100%" />
+</p>
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=langmakara&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=false&count_private=false" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=langmakara&theme=tokyonight&hide_border=true&layout=compact" />
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=langmakara&theme=radical&hide_border=true&background=0d1117" alt="GitHub streak" />
+</p>
 
-</div>
+<p align="center">
+  <img src="https://ghchart.rshah.org/00e5a0/langmakara" alt="Contribution chart" />
+</p>
+
+---
 
 ## 🏆 GitHub Trophies
 
-<div align="center">
+Achievements are included in the metrics card above. For more badges, check
+[your achievements](https://github.com/langmakara?tab=achievements).
 
-![Trophies](https://github-profile-trophy.vercel.app/?username=langmakara&theme=radical&no-frame=true&no-bg=true&margin-w=4)
+---
 
-</div>
+## 🔝 Top Repositories
 
-### 🔝 Top Contributed Repo
+Use GitHub's native pins: go to your profile → **Customize your pins** → select up to 6 repos.
+They show automatically above your README, so no image service is needed.
 
-<div align="center">
+---
 
-![Top Contributed](https://github-contributor-stats.vercel.app/api?username=langmakara&limit=5&theme=dark&combine_all_yearly_contributions=true)
-
-</div>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=langmakara&style=flat-square&color=00e5a0" alt="Profile views" />
+</p>
 
 ---
 
